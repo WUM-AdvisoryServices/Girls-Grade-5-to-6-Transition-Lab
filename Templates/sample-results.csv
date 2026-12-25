@@ -1,0 +1,11 @@
+pupil_code,eligible,enrolment_status,checkpoint_attendance_status,notes
+DEMO-01,yes,verified,active_verified,Fictional example
+DEMO-02,yes,verified,active_verified,Fictional example
+DEMO-03,yes,verified,active_verified,Fictional example
+DEMO-04,yes,verified,active_verified,Fictional example
+DEMO-05,yes,verified,active_verified,Fictional example
+DEMO-06,yes,verified,active_verified,Fictional example
+DEMO-07,yes,verified,active_verified,Fictional example
+DEMO-08,yes,verified,verification_missing,Fictional example
+DEMO-09,yes,unverified,not_applicable,Fictional example
+DEMO-10,yes,unverified,not_applicable,Fictional example
