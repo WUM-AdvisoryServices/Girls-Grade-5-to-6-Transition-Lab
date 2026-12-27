@@ -27,3 +27,14 @@ Each 41-second video illustrates one staff task and includes a knowledge check a
 Confirm the Grade 6 admissions dates and current requirements with the receiving school. Agree who may contact families and access records. Set the reporting cohort and follow-up calendar before routine outreach. Use restricted school systems for actual pupil, family, or case data.
 
 [References](REFERENCES.md) · [WUM project portfolio](https://wum-advisory.vercel.app/#/projects)
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FGirls-Grade-5-to-6-Transition-Lab%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FGirls-Grade-5-to-6-Transition-Lab%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.

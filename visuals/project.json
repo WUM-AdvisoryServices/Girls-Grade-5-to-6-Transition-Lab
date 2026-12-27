@@ -1,0 +1,53 @@
+{
+  "project": "Girls’ Grade 5-to-6 Transition Lab",
+  "audience": "Girls moving from Grade 5 to Grade 6",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4,
+    5
+  ],
+  "demographics": {
+    "source": "README.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Girls transitioning to Grade 6",
+            "percent": null
+          },
+          {
+            "label": "Caregivers",
+            "percent": null
+          },
+          {
+            "label": "Feeder and receiving school teams",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Two feeder primaries and one receiving middle school in Punjab",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
